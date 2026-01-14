@@ -1,0 +1,8 @@
+{
+  "name": "NexusSDV - African Connected EV Platform",
+  "description": "A comprehensive Software Defined Vehicle (SDV) prototype for managing FOTA updates and features-on-demand for modern electric vehicles.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
